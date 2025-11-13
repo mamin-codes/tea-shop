@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tea House</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/212865c7e2.js" crossorigin="anonymous"></script>
+    <style>
+    /* Apply Manrope globally */
+    .fontfamily {
+      font-family: 'Manrope', sans-serif;
+    }
+  </style>
+</head>
+<body class="fontfamily">
+    <!-------Main content-->
+    <main class="max-w-screen-xl mx-ato px-16 lg:px-28 ">
+        <!-----hwader section-->
+        <header class="lg:flex pt-10 mb-20">
+            <!----text content -->
+            <div>
+                <h1 class="text-5xl md:text-7xl">It's good <br> tea time at The <br> Tea House</h1>
+                <br>
+                <p class="text-gray-500 w-3/4">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quaerat, eum.</p>
+                <br>
+                <button class="bg-gradient-to-r from-orange-500 via-purple-500 to-red-500 px-5 py-3 rounded-lg text-white font-bold">Explore More <i class="fa-solid fa-arrow-right -rotate-45 text-xl"></i></button>
+            </div>
+            <!----IMAGE CONTENT-->
+            <div class="relative ">
+                <div>
+                    <img class="w-full" src="./images/banner.png" alt="">
+                </div>
+                <div class="absolute flex items-center bg-white shadow-lg px-2 py-2 md:px-10 lg:py-10 rounded-lg top-28 md:top-80 md:left-32 lg:left-28 ">
+                    <div><i class="fa-solid fa-star text-2xl text-amber-500"></i></div>
+                    <div class="ml-2">
+                        <h2 class="lg:text-2xl font-bold">5.00</h2>
+                        <p class="text-gray-500">Trust Pilot Ratings</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </header>
+        <!------Feateures product section-->
+        <section class="py-8 lg:py-24">
+            <div class="text-center mb-8">
+                <h1 class="text-3xl md:text-4xl font-bold mb-5">Our Featured Product</h1>
+                <p class="text-gray-600 mx-auto max-w-xl">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Adipisci, rem commodi aperiam quia eius cum provident voluptas accusantium ipsam debitis.</p>
+
+            </div>
+            <!-----Grid card-->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 text-center">
+                <!---product-->
+                <div class="rounded-lg shadow-md bg-gray-50 overflow-hidden">
+                    <img class="mx-auto pt-4" src="./images/tea-1.png" alt="">
+                    <div class="p-4">
+                        <h2 class="font-bold text-xl">Milk Tea</h2>
+                        <p class="text-gray-600">Creamer could be replaced by fresh milk</p>
+                    </div>
+                </div>
+                <div class="rounded-lg shadow-md bg-gray-50 overflow-hidden">
+                    <img class="mx-auto pt-4" src="./images/tea-2.png" alt="">
+                    <div class="p-4">
+                        <h2 class="font-bold text-xl">Black Tea</h2>
+                        <p class="text-gray-600">Creamer could be replaced by fresh milk</p>
+                    </div>
+                </div>
+                <div class="rounded-lg shadow-md bg-gray-50 overflow-hidden">
+                    <img class="mx-auto pt-4" src="./images/tea-3.png" alt="">
+                    <div class="p-4">
+                        <h2 class="font-bold text-xl">Lemon Tea</h2>
+                        <p class="text-gray-600">Creamer could be replaced by fresh milk</p>
+                    </div>
+                </div>
+                <div class="rounded-lg shadow-md bg-gray-50 overflow-hidden">
+                    <img class="mx-auto pt-4" src="./images/tea-4.png" alt="">
+                    <div class="p-4">
+                        <h2 class="font-bold text-xl">Green Tea</h2>
+                        <p class="text-gray-600">Creamer could be replaced by fresh milk</p>
+                    </div>
+                </div>
+
+
+            </div>
+
+        </section>
+        <!---Great TEA section-->
+        <section class="mb-24">
+            <div class="grid grid-cols-1 lg:grid-cols-2 ">
+                <!-----Imgage section-->
+                <div class="grid grid-cols-2 grid-rows-3 gap-4 lg:w-5/6">
+                    <div class="h-38 bg-gradient-to-r from-red-100 to-red-50 rounded-xl">
+
+                    </div>
+                    <div class="bg-orange-50 rounded-xl row-span-2">
+                        <img class="mx-auto my-5" src="./images/fresh-1.png" alt="">
+                       
+                    </div>
+                    <div class="bg-stone-100 rounded-xl row-span-2">
+                        <img class="mx-auto my-5" src="./images/fresh-2.png" alt="">
+                       
+                    </div>
+                     <div class="h-38 bg-gradient-to-r from-stone-200 to-stone-100 rounded-xl">
+
+                    </div>
+
+
+                </div>
+                <!-----text section-->
+                <div>
+                    <h1 class="text-5xl font-bold mb-5">Great Tea, Freshly Presented</h1>
+                    <p class="text-gray-500">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Fuga ducimus laborum, fugit nisi iusto eveniet accusamus odit iure? Sed, nostrum.</p>
+                    <br>
+                    <h1 class="text-2xl font-bold mb-5 ">Unique Test</h1>
+                    <p class="text-gray-500">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aut, assumenda!</p>
+                    <br>
+                    <h1 class="text-2xl font-bold mb-5 ">Premium Quality</h1>
+                    <p class="text-gray-500">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Qui odit voluptatibus eveniet?</p>
+                </div>
+                
+            </div>
+
+        </section>
+        <!---Reviews Section-->
+        <section class="mb-24">
+            <div class="bg-gradient-to-r from-orange-500 to-red-500 rounded-xl grid grid-cols-1 lg:grid-cols-2 text-white px-7 md:px-16 ">
+                <!-----text section-->
+                <div class="flex justify-center items-center overflow-hidden">
+                    <div class="w-5/6">
+                        <h1 class="text-5xl font-bold mb-5 mt-10">Meet Our Super Client</h1>
+                        <p class="mb-5">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Temporibus quo, iste error illo a aliquid sit officiis voluptates culpa ullam veritatis ea tenetur similique! Nam, quam. Praesentium quisquam accusamus corrupti.</p>
+                        <button class="bg-white text-orange-700 px-3 py-2 rounded-lg">Show All</button>
+
+                    </div>
+
+                </div>
+               
+                <!------Reviews card section-->
+                <div class="relative py-24 items-center">
+                    <!-----MIddle card-->
+                    <div class="absolute z-10 top-44 md:top-52">
+                         <div class="h-56 bg-white text-black rounded-lg w-full md:w-3/4 flex items-center px-5 pt-5">
+                        <div class="absolute -top-5 -left-5 bg-white rounded-full">
+                            <img class="p-1" src="./images/client.png" alt="">
+
+                        </div>
+                        <div>
+                            <p class="text-gray-500 mb-5">Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae sequi distinctio ut, perferendis ipsa dolore nesciunt temporibus veritatis hic libero!</p>
+                            <h1 class="font-bold">Inaya Sidney</h1>
+                            <small class="font-bold text-gray-500">Businessmen</small>
+                        </div>
+
+                    </div>
+                    </div>
+
+                    <!----top card-->
+                    <div class="relative left-8 md:left-32 h-56 bg-white text-black rounded-lg w-full md:w-3/4 flex items-center px-5 pt-5 opacity-40">
+                        <div class="absolute -top-5 -left-5 bg-white rounded-full">
+                            <img class="p-1" src="./images/client.png" alt="">
+
+                        </div>
+                        <div>
+                            <p class="text-gray-500 mb-5">Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae sequi distinctio ut, perferendis ipsa dolore nesciunt temporibus veritatis hic libero!</p>
+                            <h1 class="font-bold">Inaya Sidney</h1>
+                            <small class="font-bold text-gray-500">Businessmen</small>
+                        </div>
+
+                    </div>
+                    <!----middle card-->
+                    <!----bottom card-->
+                    <div class="relative left-8 md:left-32 top-10 h-56 bg-white text-black rounded-lg w-full md:w-3/4 flex items-center px-5 pt-5 opacity-40">
+                        <div class="absolute -top-5 -left-5 bg-white rounded-full">
+                            <img class="p-1" src="./images/client.png" alt="">
+
+                        </div>
+                        <div>
+                            <p class="text-gray-500 mb-5">Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae sequi distinctio ut, perferendis ipsa dolore nesciunt temporibus veritatis hic libero!</p>
+                            <h1 class="font-bold">Inaya Sidney</h1>
+                            <small class="font-bold text-gray-500">Businessmen</small>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+
+
+            </div>
+
+
+        </section>
+        <!-------New section Homework -->
+        <section>
+            <!---text section-->
+            <div class="text-center mt-32">
+                <h1 class="text-3xl font-bold text-[rgba(28, 28, 28, 1);]">News & Events</h1>
+                <p class="text-gray-500 mt-5">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam itaque expedita saepe dolorem aliquam obcaecati praesentium aspernatur? Pariatur, sint at.</p>
+
+            </div>
+            <!-----card section-->
+            <div class="grid gap-30 grid-cols-1 md:grid-cols-2 lg:grid-cols-3 justify-items-center">
+                <div class="w-92 h-112 rounded-lg border border-gray-700 shadow-2xl  shadow-gray-600mt-13 my-6 mt-12">
+                <div class="text-left px-6 pt-6 space-y-5">
+                    <img class="w-80 h-46" src="./images/news-1.png" alt="">
+                    <p class="text-gray-400">Feb, 2027</p>
+                    <h3 class="font-bold">Collecting 8 points for discount</h3>
+                    <p class="text-gray-500">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Assumenda, itaque.</p>
+                    <small class="text-gray-500">Learn More</small>
+                </div>
+            </div>
+            <div class="w-92 h-112 rounded-lg border border-gray-700 shadow-2xl  shadow-gray-600mt-13 my-6 mt-12">
+                <div class="text-left px-6 pt-6 space-y-5">
+                    <img class="w-80 h-46" src="./images/news-2.png" alt="">
+                    <p class="text-gray-400">Feb, 2027</p>
+                    <h3 class="font-bold">Collecting 8 points for discount</h3>
+                    <p class="text-gray-500">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Assumenda, itaque.</p>
+                    <small class="text-gray-500">Learn More</small>
+                </div>
+            </div>
+            <div class="w-92 h-112 rounded-lg border border-gray-700 shadow-2xl  shadow-gray-600mt-13 my-6 mt-12">
+                <div class="text-left px-6 pt-6 space-y-5">
+                    <img class="w-80 h-46" src="./images/news-3.png" alt="">
+                    <p class="text-gray-400">Feb, 2027</p>
+                    <h3 class="font-bold">Collecting 8 points for discount</h3>
+                    <p class="text-gray-500">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Assumenda, itaque.</p>
+                    <small class="text-gray-500">Learn More</small>
+                </div>
+            </div>
+            </div>
+            
+
+        </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </main>
+    <!-------New section Homework -->
+    <footer class="bg-orange-100  text-gray-700 py-10 px-4 md:px-16 mt-30">
+        <div class="w-9/12 mx-auto">
+            <!---logo-->
+            <div class="mb-8 flex justify-between">
+                <img class="mb-8" src="./images/cup.png" alt="">
+                <div class="flex items-center gap-2">
+                    <h4>Ready to Get Started</h4>
+                    <button class="bg-gradient-to-r from-orange-500 to-red-500 px-3 py-2  rounded-lg text-white font-bold">Get Started</button>
+
+                </div>
+
+            </div>
+            <!----Links-->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+                <!-------First column-->
+                <div>
+                    <h3 class="font-semibold text-lg mb-3">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li>
+                            <a class="hover:text-orange-600" href="#">Home</a>
+                        </li>
+                        <li>
+                            <a class="hover:text-orange-600" href="#">About Us </a>
+                        </li>
+                        <li>
+                            <a class="hover:text-orange-600" href="#">Insurance</a>
+                        </li>
+                        <li>
+                            <a class="hover:text-orange-600" href="#">Privacy Policy</a>
+                        </li>
+
+                        
+                    </ul>
+                </div>
+                <!----second column-->
+                 <div>
+                    <h3 class="font-semibold text-lg mb-3">Our Services</h3>
+                    <ul class="space-y-2">
+                        <li>
+                            <a class="hover:text-orange-600" href="#">Home</a>
+                        </li>
+                        <li>
+                            <a class="hover:text-orange-600" href="#">About Us </a>
+                        </li>
+                        <li>
+                            <a class="hover:text-orange-600" href="#">Insurance</a>
+                        </li>
+                         <li>
+                            <a class="hover:text-orange-600" href="#">Privacy Policy</a>
+                        </li>
+
+                        
+                    </ul>
+                </div>
+                 <div>
+                    <h3 class="font-semibold text-lg mb-3">Help</h3>
+                    <ul class="space-y-2">
+                        <li>
+                            <a class="hover:text-orange-600" href="#">Home</a>
+                        </li>
+                        <li>
+                            <a class="hover:text-orange-600" href="#">About Us </a>
+                        </li>
+
+                        
+                    </ul>
+                </div>
+                <!---Fouth Column--->
+<div class="flex flex-col space-y-4">
+  <!-- Heading -->
+  <h3 class="font-semibold text-lg">Subscribe to our newsletter</h3>
+  
+  <!-- Input + Button Row -->
+  <div class="flex items-center space-x-3">
+    <input 
+      class="bg-transparent border-b-2 border-black w-4/6 md:w-5/6 focus:outline-none" 
+      placeholder="Email Address" 
+      type="email">
+    
+    <button class="w-8 h-8 flex items-center justify-center bg-orange-600 text-white rounded-full">
+      <i class="fa-solid fa-chevron-right"></i>
+    </button>
+  </div>
+
+  <!-- Social Icons Row -->
+  <div class="flex space-x-5 text-xl text-gray-600">
+    <i class="fa-brands fa-facebook"></i>
+    <i class="fa-brands fa-square-instagram"></i>
+    <i class="fa-brands fa-square-twitter"></i>
+  </div>
+</div>
+<div class="text-center lg:text-center pt-4 mt-4">
+  <p class="text-sm text-gray-600">
+    © 2025 Md Mamin Sheikh. All rights reserved.
+  </p>
+</div>
+
+
+    </footer>
+
+</body>
+</html>
